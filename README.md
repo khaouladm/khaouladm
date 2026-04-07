@@ -132,9 +132,10 @@ My work focuses on turning data into usable systems, not just models.
 
 <div align="center">
 
-![Khaoula's GitHub stats](https://github-readme-stats.vercel.app/api?username=khaouladm&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7F77DD&icon_color=D4537E&text_color=FFFFFF)
+[![trophy](https://github-profile-trophy.vercel.app/?username=khaouladm&theme=tokyonight&no-frame=true&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=khaouladm&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7F77DD&text_color=FFFFFF)
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=khaouladm&theme=tokyonight)
+![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=khaouladm&theme=tokyonight)
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=khaouladm&theme=tokyonight&hide_border=true&background=0D1117&stroke=7F77DD&ring=D4537E&fire=EF9F27&currStreakLabel=FFFFFF)](https://git.io/streak-stats)
 
